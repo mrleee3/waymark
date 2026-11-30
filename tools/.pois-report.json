@@ -1,8 +1,8 @@
 {
- "when": "2026-11-23T15:24:38.141Z",
+ "when": "2026-11-30T16:32:45.310Z",
  "complete": false,
- "kept": 21127,
- "raw": 79437,
+ "kept": 10263,
+ "raw": 39251,
  "bands": [
   {
    "band": "49.800-50.733",
@@ -11,58 +11,58 @@
   },
   {
    "band": "50.733-51.667",
-   "ok": true,
-   "count": 26068
+   "ok": false,
+   "error": "This operation was aborted"
   },
   {
    "band": "51.667-52.600",
-   "ok": true,
-   "count": 15278
+   "ok": false,
+   "error": "This operation was aborted"
   },
   {
    "band": "52.600-53.533",
    "ok": true,
-   "count": 18130
+   "count": 18144
   },
   {
    "band": "53.533-54.467",
    "ok": true,
-   "count": 10592
+   "count": 10708
   },
   {
    "band": "54.467-55.400",
    "ok": true,
-   "count": 5133
+   "count": 5085
   },
   {
    "band": "55.400-56.333",
    "ok": false,
-   "error": "HTTP 502 from overpass.private.coffee"
+   "error": "HTTP 504 from overpass.private.coffee"
   },
   {
    "band": "56.333-57.267",
-   "ok": false,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 1178
   },
   {
    "band": "57.267-58.200",
    "ok": true,
-   "count": 531
+   "count": 529
   },
   {
    "band": "58.200-59.133",
-   "ok": true,
-   "count": 106
-  },
-  {
-   "band": "59.133-60.067",
    "ok": false,
    "error": "This operation was aborted"
   },
   {
+   "band": "59.133-60.067",
+   "ok": true,
+   "count": 11
+  },
+  {
    "band": "60.067-61.000",
    "ok": true,
-   "count": 32
+   "count": 28
   }
  ]
 }
